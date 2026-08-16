@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Platinum Kutz | Business Website</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav>
+        <h1>Platinum Kutz</h1>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#booking">Book</a></li>
+        </ul>
+      </nav>
+      <section>
+        <h2>Professional grooming for modern professionals</h2>
+        <p>Fast booking, transparent pricing, and quality service for every client.</p>
+        <a class="cta" href="#booking">Book an Appointment</a>
+      </section>
+    </header>
+
+    <main>
+      <section id="services" class="card">
+        <h3>Services</h3>
+        <ul>
+          <li>Classic Haircut — $30</li>
+          <li>Haircut + Beard Trim — $45</li>
+          <li>Premium Grooming Package — $60</li>
+        </ul>
+      </section>
+
+      <section id="about" class="card">
+        <h3>About Us</h3>
+        <p>
+          Platinum Kutz helps busy customers stay sharp with reliable scheduling,
+          skilled barbers, and a welcoming in-shop experience.
+        </p>
+      </section>
+
+      <section id="booking" class="card">
+        <h3>Book an Appointment</h3>
+        <form id="booking-form" novalidate>
+          <label>
+            Name
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Service
+            <select name="service" required>
+              <option value="">Select a service</option>
+              <option>Classic Haircut</option>
+              <option>Haircut + Beard Trim</option>
+              <option>Premium Grooming Package</option>
+            </select>
+          </label>
+          <label>
+            Date
+            <input type="date" name="date" required />
+          </label>
+          <button type="submit">Confirm Booking</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <small>&copy; <span id="year"></span> Platinum Kutz</small>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
